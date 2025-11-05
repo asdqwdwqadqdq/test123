@@ -1,0 +1,38 @@
+import type { User } from "./user" // Assuming User is declared in a separate file
+
+const mockUsers: User[] = [
+  {
+    id: "1",
+    username: "Kaid",
+    email: "Kaid@example.com",
+    password: "YzZeFoBq0KkN6Ymx",
+    role: "Admin",
+    avatar: "https://files.catbox.moe/y7myfv.jpg",
+    bio: "@scarycat23",
+    createdAt: new Date("2001-09-11"),
+    joinedAt: new Date("2001-09-11"),
+    lastSeen: new Date(),
+    isOnline: false,
+    banned: false,
+    nameColor: undefined,
+    followers: [],
+    following: [],
+  },
+  {
+    id: "2",
+    username: "X9",
+    email: "X9@example.com",
+    password: "ewfwefwsdxcf#%$@W#WSECSDF",
+    role: "Admin",
+    avatar: "https://files.catbox.moe/bmlap3.jpg",
+    bio: "looooooool",
+    createdAt: new Date("2019-08-25"),
+    joinedAt: new Date("2019-08-25"),
+    lastSeen: new Date(),
+    isOnline: false,
+    banned: false,
+    nameColor: undefined,
+    followers: [],
+    following: [],
+  },
+]
